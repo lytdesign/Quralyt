@@ -4,14 +4,13 @@
 
 <br />
 
-![Status](https://img.shields.io/badge/Status-Prelaunch%20Development-E8B84B?style=for-the-badge&labelColor=26114D)
+![Android](https://img.shields.io/badge/Android-v1.0.6%20(Build%208)-E8B84B?style=for-the-badge&logo=android&logoColor=26114D&labelColor=26114D)
+![iOS](https://img.shields.io/badge/iOS-Pre--Signing%20Preparation-26114D?style=for-the-badge&logo=apple&logoColor=white&labelColor=191850)
 ![Price](https://img.shields.io/badge/Core-Free%20Forever-26114D?style=for-the-badge&labelColor=191850)
-![Android](https://img.shields.io/badge/Android-In%20Testing-26114D?style=for-the-badge&logo=android&logoColor=white&labelColor=191850)
-![iOS](https://img.shields.io/badge/iOS-Planned-26114D?style=for-the-badge&logo=apple&logoColor=white&labelColor=191850)
-![Built with FlutterFlow](https://img.shields.io/badge/Built%20with-Flutter%20%2B%20FlutterFlow-26114D?style=for-the-badge&labelColor=191850)
+![Privacy](https://img.shields.io/badge/Privacy-No%20Ads%20%C2%B7%20No%20Tracking-26114D?style=for-the-badge&labelColor=191850)
 ![Mission](https://img.shields.io/badge/Mission-Sadaqah%20Jariyah-E8B84B?style=for-the-badge&labelColor=26114D)
 
-[**About**](#about) &nbsp;·&nbsp; [**Design**](#design-system) &nbsp;·&nbsp; [**Features**](#reading-experience) &nbsp;·&nbsp; [**Roadmap**](#roadmap) &nbsp;·&nbsp; [**Screenshots**](#screenshots) &nbsp;·&nbsp; [**Support**](#support-quralyt) &nbsp;·&nbsp; [**Credits**](#credits)
+[**About**](#about) &nbsp;·&nbsp; [**Download & Security**](#download--security-verification) &nbsp;·&nbsp; [**Features**](#reading-experience) &nbsp;·&nbsp; [**Privacy**](#privacy) &nbsp;·&nbsp; [**Languages**](#languages) &nbsp;·&nbsp; [**Roadmap**](#roadmap) &nbsp;·&nbsp; [**Screenshots**](#screenshots) &nbsp;·&nbsp; [**Support**](#support-quralyt) &nbsp;·&nbsp; [**Credits**](#credits)
 
 </div>
 
@@ -19,12 +18,13 @@
 
 **QuraLYT** is an ad free, privacy first Qur'an app. Its core reading and listening experience is free for every Muslim, forever. Optional Pro and Elite experiences are planned for the future.
 
-*This public repository documents QuraLYT, its design, accessibility principles, features, and roadmap. It is not a public release of the proprietary application source code.*
+*This public repository documents QuraLYT, its design, accessibility principles, features, security verification, and roadmap. It is not a public release of the proprietary application source code.*
 
 > [!NOTE]
-> **Current status.** QuraLYT is an independently developed Android app in prelaunch testing. Its core reader, translations, Tafsir, LYTSnap sharing, bookmarks, and audio playback have been implemented. Current work includes final fixes, device testing, accessibility improvements, content verification, and optional TTS voice delivery. Not every feature is release ready yet.
->
-> QuraLYT is not yet available on Google Play or the App Store. Android comes first; iOS is planned for later. In sha Allah.
+> **Current status.**
+> - **Android (Live):** **QuraLYT Free V1.0.6 (Build 8)** is publicly available via the official website at [quralyt.com](https://quralyt.com), complete with the core Qur'an reader, 30 Qur'an translations, English Tafsir Ibn Kathir, 114 original Surah artworks, offline recitations, four downloadable offline neural translation voices, bookmarks, and LYTSnap™ sharing.
+> - **Google Play:** The LYTDesign Google Play developer account is active and verified; QuraLYT is not yet published on Google Play, and [quralyt.com](https://quralyt.com) is currently the official download channel.
+> - **iOS (In Preparation):** **QuraLYT Free V1.0.0** (iPhone & iPad) has completed pre-signing preparation and is awaiting Apple Developer Program membership and physical device testing. It is not yet publicly released. In sha Allah.
 
 <br />
 
@@ -130,7 +130,7 @@ Accessibility has guided QuraLYT from the beginning, not as a feature added late
 
 This is also part of why the interface is built on LYTGrid: predictable, single-purpose boxes reduce the mental effort needed just to operate the app, which matters as much for accessibility as it does for calm reading.
 
-Optional offline text to speech for translations is being developed as an accessibility aid. Its voice download system is still under testing and is not yet a released feature. For Qur'an recitation, the dedicated audio player remains the appropriate choice.
+Optional offline neural text to speech for translations is available as an accessibility aid in Android Free V1.0.6 (and prepared for iOS V1.0.0), with **four downloadable offline voices: English, Turkish, Japanese, and Mandarin Chinese**. For Qur'an recitation, the dedicated audio player remains the appropriate choice.
 
 *Formal compliance badges will only be published once independently audited. I do not want to overclaim accessibility before it is verified.*
 
@@ -199,11 +199,40 @@ Special reading modes include Full Screen Mode, Quiet Mode, Child Mode, Elderly 
 
 <br />
 
+## Download & Security Verification
+
+Download QuraLYT Free for Android exclusively through the official website at [**quralyt.com**](https://quralyt.com), which presents the official release details and security verification gate before download.
+
+| Field | Verified Value |
+| :--- | :--- |
+| **Current Android Release** | **QuraLYT Free V1.0.6 (Build 8)** (`com.lytdesign.quralyt`) |
+| **Official Download Page** | [quralyt.com](https://quralyt.com) |
+| **APK SHA-256** | `a5669156e88f1bb0e791054f3aae30b8c32e6837af382dae7f768e98e4ec3623` |
+| **Signing Certificate SHA-256** | `b2c9be9c3dea2bd16d7d248a64c7c8ac33aeec6bc3ce2307a586dc65936cf6dd` |
+| **Automated Security Verification** | Daily independent ClamAV scanning published in [release-manifest.json](https://security.quralyt.com/release-manifest.json) |
+
+*ClamAV is a single signature-based scanner; zero detections provide an automated sanity check and do not guarantee an APK is malware-free. ClamAV is a trademark of Cisco Systems, Inc.; published reports do not imply endorsement.*
+
+<br />
+
+## Privacy
+
+QuraLYT is built around a local-first, privacy-by-design architecture:
+
+- **No advertising, no user tracking, and no third-party analytics.**
+- **No account or sign-up required** to read, listen, bookmark, or save reading progress.
+- Reading preferences, bookmarks, and progress are stored locally on your device.
+- Optional community features (such as bug reports, feedback, or ratings) only transmit what you explicitly choose to submit.
+
+Read the full Privacy Policy at [**quralyt.com/privacy.html**](https://quralyt.com/privacy.html).
+
+<br />
+
 ## Languages
 
-**V1 interface languages:** English, Norwegian, Japanese, Bengali, Turkish, Indonesian, and Traditional Chinese.
-
-The Qur'an is read in Arabic. Translation availability is separate from interface language availability and depends on the source and language; not every translation is available in every language.
+- **27 interface languages:** English, Japanese, Bengali, Norwegian Bokmål, Turkish, Indonesian, Simplified Chinese, Albanian, Cebuano, Bosnian, Croatian, German, Khmer, Lithuanian, Serbian (Cyrillic), Sinhala, Swedish, Tagalog, Tajik, Thai, Uzbek, Vietnamese, Italian, Greek, Korean, Persian, and Somali.
+- **30 available Qur'an translations** of the meaning, plus **English Tafsir Ibn Kathir**. The Qur'an is read in Arabic; translation availability is separate from interface language availability and depends on verified sources — not every interface language currently has a Qur'an translation.
+- **4 downloadable offline neural translation voices:** English, Turkish, Japanese, and Mandarin Chinese.
 
 **Long term vision, underserved languages, future phases:** Fulfulde, Bambara, Wolof, Mooré, Igbo, Mandinka, Lingala, Dinka, Tigrinya, and more planned.
 
@@ -215,15 +244,14 @@ Many of these languages have little or no Qur'an resources available today. This
 
 | Stage | Status |
 | :--- | :--- |
-| Core UI design system | ✅ Done |
-| Android phone interface and core reading experience | ✅ Implemented |
-| Translation, Tafsir, LYTSnap, and audio features | ✅ Implemented; final verification ongoing |
-| Recitation downloads, scheduling, and media controls | 🔄 Device testing |
-| Optional offline TTS and voice downloads | 🔄 Under testing |
-| Content, licensing, accessibility, and release checks | 🔄 In progress |
-| Public Android beta | ⏳ Planned |
-| Android V1 release | ⏳ Planned |
-| iOS, tablet, TV, car, and expanded learning features | ⏳ Future phases |
+| Core UI design system (LYTGrid™) | ✅ Done |
+| Android phone interface, 27 UI languages, 30 translations & Tafsir Ibn Kathir | ✅ Released (Android Free V1.0.6, Build 8) |
+| Recitation downloads, scheduling, media controls & LYTSnap™ sharing | ✅ Released (Android Free V1.0.6, Build 8) |
+| Four downloadable offline neural translation voices (EN, TR, JA, ZH) | ✅ Released (Android Free V1.0.6, Build 8) |
+| Official website distribution, SHA-256 & daily ClamAV verification | ✅ Live at [quralyt.com](https://quralyt.com) |
+| iOS V1.0.0 (iPhone & iPad) | 🔄 Pre-signing preparation complete (awaiting Apple Developer membership & physical testing) |
+| Google Play publication | ⏳ Planned (developer account active & verified) |
+| Dedicated tablet mode, TV, car (LYTDash™), and expanded learning features | ⏳ Future phases |
 
 *Further public documentation may include release notes, accessibility findings, and source acknowledgements. This documentation repository is not an invitation to modify QuraLYT's proprietary app code.*
 
@@ -270,9 +298,12 @@ QuraLYT is built as a long term project to serve the Muslim Ummah through a free
 
 There are no investors, no advertising, and no user profiling. If you would like to help support continued development, accessibility improvements, translations, and maintenance, your support is greatly appreciated and always voluntary. The core Qur'an reading experience will remain free for everyone, In sha Allah.
 
+- **Website & Android:** Voluntary support is currently available through [quralyt.com/support.html](https://quralyt.com/support.html) and [Ko-fi](https://ko-fi.com/quralyt).
+- **iOS (Future):** Voluntary native in-app support via Apple StoreKit is prepared for the future iOS release and is not publicly available yet.
+
 <div align="center">
 
-[**Support →**](https://quralyt.com/support.html) &nbsp;·&nbsp; [**Ko-fi →**](https://ko-fi.com/quralyt) &nbsp;·&nbsp; [**Instagram →**](https://www.instagram.com/quralyt/) &nbsp;·&nbsp; [**quralyt.com →**](https://quralyt.com)
+[**quralyt.com →**](https://quralyt.com) &nbsp;·&nbsp; [**Support →**](https://quralyt.com/support.html) &nbsp;·&nbsp; [**Contact →**](https://quralyt.com/contact.html) &nbsp;·&nbsp; [**Privacy Policy →**](https://quralyt.com/privacy.html) &nbsp;·&nbsp; [**Ko-fi →**](https://ko-fi.com/quralyt) &nbsp;·&nbsp; [**Instagram →**](https://www.instagram.com/quralyt/)
 
 </div>
 
@@ -296,9 +327,12 @@ Built with the intention of sadaqah jariyah, for the Ummah, In sha Allah.
 
 **With sincere gratitude to:**
 
+- **Tanzil:** for the Uthmani Arabic Qur'an text (CC BY 3.0).
+- **QuranWBW:** for IndoPak Arabic script resources used in QuraLYT.
 - **Rowwad Translation Center:** for the translations of Qur'anic meaning used in QuraLYT.
-- **QuranEnc:** for making Rowwad translations available and confirming permission to republish them in QuraLYT under the stated conditions.
-- **MP3Quran:** for granting permission to use the recitations of Sheikh Abdulrasheed Ali Sufi in QuraLYT. This acknowledgement concerns those recordings, not the entire MP3Quran catalogue.
+- **QuranEnc:** for making translations of Qur'anic meaning available for use in QuraLYT under the applicable attribution and republication terms.
+- **Safha Journal:** for English Tafsir Ibn Kathir resources (CC BY 4.0).
+- **MP3Quran:** for the recitations of Sheikh Abdulrasheed Ali Sufi used in QuraLYT. This acknowledgement concerns those recordings, not the entire MP3Quran catalogue.
 
 May Allah reward everyone who has helped make these resources available and accept their efforts. Ameen.
 
