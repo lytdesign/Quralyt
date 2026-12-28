@@ -4,7 +4,7 @@
 
 <br />
 
-![Android](https://img.shields.io/badge/Android-v1.0.6%20(Build%208)-E8B84B?style=for-the-badge&logo=android&logoColor=26114D&labelColor=26114D)
+![Android](https://img.shields.io/badge/Android-v1.0.16%20(Build%2019)-E8B84B?style=for-the-badge&logo=android&logoColor=26114D&labelColor=26114D)
 ![iOS](https://img.shields.io/badge/iOS-Pre--Signing%20Preparation-26114D?style=for-the-badge&logo=apple&logoColor=white&labelColor=191850)
 ![Price](https://img.shields.io/badge/Core-Free%20Forever-26114D?style=for-the-badge&labelColor=191850)
 ![Privacy](https://img.shields.io/badge/Privacy-No%20Ads%20%C2%B7%20No%20Tracking-26114D?style=for-the-badge&labelColor=191850)
@@ -22,7 +22,7 @@
 
 > [!NOTE]
 > **Current status.**
-> - **Android (Live):** **QuraLYT Free V1.0.6 (Build 8)** is publicly available via the official website at [quralyt.com](https://quralyt.com), complete with the core Qur'an reader, 30 Qur'an translations, English Tafsir Ibn Kathir, 114 original Surah artworks, offline recitations, four downloadable offline neural translation voices, bookmarks, and LYTSnap™ sharing.
+> - **Android (Live):** **QuraLYT Free V1.0.16 (Build 19)** is publicly available via the official website at [quralyt.com](https://quralyt.com), complete with the core Qur'an reader, 31 Qur'an translations, English Tafsir Ibn Kathir, 114 original Surah artworks, offline recitations, four downloadable offline neural translation voices, bookmarks, and LYTSnap™ sharing.
 > - **Google Play:** The LYTDesign Google Play developer account is active and verified; QuraLYT is not yet published on Google Play, and [quralyt.com](https://quralyt.com) is currently the official download channel.
 > - **iOS (In Preparation):** **QuraLYT Free V1.0.0** (iPhone & iPad) has completed pre-signing preparation and is awaiting Apple Developer Program membership and physical device testing. It is not yet publicly released. In sha Allah.
 
@@ -43,7 +43,7 @@ Many Qur'an apps are cluttered with ads, subscriptions, and data collection. I a
 | Every decision begins with that question | |
 | :--- | :--- |
 | Accessibility at the core, not added afterward | No advertising, ever |
-| Privacy by design, before profiling | No tracking, ever |
+| Privacy by design, before profiling | No advertising or analytics trackers |
 | Clarity before complexity | Built for everyone, not just the technically confident |
 | Community focused development, shaped by feedback rather than analytics | |
 
@@ -100,12 +100,12 @@ Within that system, QuraLYT's visual language is built to feel close to the trad
 
 *What QuraLYT is built to offer:*
 
-<img src="assets/features.svg" alt="What QuraLYT is built to offer: the complete Qur'an with no account required, immersive audio, LYTFocus full screen mode, LYTSnap sharing, ribbon bookmarks, and calm themes." width="100%" />
+<img src="assets/features.svg" alt="What QuraLYT is built to offer: the complete Qur'an with no account required, immersive audio, Full Screen Mode, LYTSnap sharing, ribbon bookmarks, and calm themes." width="100%" />
 
 <br />
 
 - Complete Qur'an, all 114 Surahs, every Ayah
-- **LYTFocus™:** Full Screen Mode, one tap to remove every distraction
+- **Full Screen Mode:** one tap to remove every distraction
 - Ribbon style bookmarks, inspired by the traditional Mushaf, with reading progress saved
 - 114 Surah artworks throughout the app
 - Immersive Classic Audio Player, paired with Surah artwork, reciter selection, and playback controls
@@ -130,7 +130,7 @@ Accessibility has guided QuraLYT from the beginning, not as a feature added late
 
 This is also part of why the interface is built on LYTGrid: predictable, single-purpose boxes reduce the mental effort needed just to operate the app, which matters as much for accessibility as it does for calm reading.
 
-Optional offline neural text to speech for translations is available as an accessibility aid in Android Free V1.0.6 (and prepared for iOS V1.0.0), with **four downloadable offline voices: English, Turkish, Japanese, and Mandarin Chinese**. For Qur'an recitation, the dedicated audio player remains the appropriate choice.
+Optional offline neural text to speech for translations is available as an accessibility aid in Android Free V1.0.16 (and prepared for iOS V1.0.0), with **four downloadable offline voices: English, Turkish, Japanese, and Mandarin Chinese**. For Qur'an recitation, the dedicated audio player remains the appropriate choice.
 
 *Formal compliance badges will only be published once independently audited. I do not want to overclaim accessibility before it is verified.*
 
@@ -145,7 +145,7 @@ Beyond phone support today, the platform vision includes:
 | | |
 | :--- | :--- |
 | **Tablet support**<br />A true tablet layout built for larger screens. | **Android TV support**<br />Bringing the Qur'an to a shared screen for families and gatherings. |
-| **Car support, through LYTDash™ Mode**<br />A landscape, glance friendly dashboard designed for car displays and hands free listening. | **Multi user profiles**<br />One Elite subscription for the whole family, with separate bookmarks, progress, and preferences. |
+| **Car support, through LYTDash™ Mode**<br />A landscape, glance friendly dashboard designed for car displays and hands free listening. | **Multi user profiles**<br />Separate bookmarks, progress, and preferences for each member of a family. |
 | **Cloud backup**<br />Securely syncing bookmarks, notes, and reading progress across personal devices. | |
 
 <br />
@@ -176,7 +176,7 @@ QuraLYT is built on a simple promise: the core Qur'an experience will always rem
 
 For readers who want to go beyond a conventional Qur'an app, QuraLYT plans optional Pro and Elite experiences. These are not about restricting access to the Qur'an. They are about expanding how people can engage with it, through additional personalization, enhanced reading environments, cross device experiences, and future features that help different readers connect with the Qur'an in ways that suit them.
 
-Elite is planned as QuraLYT's long term premium experience: the full set of premium themes, cloud backup across devices, multi user family profiles, and the platform capabilities planned for tablet, TV, and car use. It is intended for readers and families who want the most complete version of QuraLYT, while the core reading experience remains exactly as free as it is for everyone else.
+Elite is planned as QuraLYT's long term premium experience, including the TV and Car experiences. Pro is planned to include advanced study features and supported tablet experiences. Premium themes are a separate entitlement, not tied to an edition. Accounts and cloud sync are not operational. Elite is intended for readers and families who want the most complete version of QuraLYT, while the core reading experience remains exactly as free as it is for everyone else.
 
 When available, optional Pro and Elite purchases are intended to help support continued development of the free core experience, accessibility improvements, and long term maintenance for the benefit of the Ummah.
 
@@ -205,7 +205,7 @@ Download QuraLYT Free for Android exclusively through the official website at [*
 
 | Field | Verified Value |
 | :--- | :--- |
-| **Current Android Release** | **QuraLYT Free V1.0.6 (Build 8)** (`com.lytdesign.quralyt`) |
+| **Current Android Release** | **QuraLYT Free V1.0.16 (Build 19)** (`com.lytdesign.quralyt`) |
 | **Official Download Page** | [quralyt.com](https://quralyt.com) |
 | **APK SHA-256** | `a5669156e88f1bb0e791054f3aae30b8c32e6837af382dae7f768e98e4ec3623` |
 | **Signing Certificate SHA-256** | `b2c9be9c3dea2bd16d7d248a64c7c8ac33aeec6bc3ce2307a586dc65936cf6dd` |
@@ -219,10 +219,11 @@ Download QuraLYT Free for Android exclusively through the official website at [*
 
 QuraLYT is built around a local-first, privacy-by-design architecture:
 
-- **No advertising, no user tracking, and no third-party analytics.**
+- **No advertising, no analytics trackers, and no selling of personal information.**
 - **No account or sign-up required** to read, listen, bookmark, or save reading progress.
 - Reading preferences, bookmarks, and progress are stored locally on your device.
 - Optional community features (such as bug reports, feedback, or ratings) only transmit what you explicitly choose to submit.
+- Two automatic checks connect to QuraLYT's servers without an identifier: the update check (website version) and, while the launch offer runs, the gift availability check. The Privacy Policy explains exactly what is sent.
 
 Read the full Privacy Policy at [**quralyt.com/privacy.html**](https://quralyt.com/privacy.html).
 
@@ -250,7 +251,7 @@ Many of these languages have little or no Qur'an resources available today. This
 | Four downloadable offline neural translation voices (EN, TR, JA, ZH) | ✅ Released (Android Free V1.0.6, Build 8) |
 | Official website distribution, SHA-256 & daily ClamAV verification | ✅ Live at [quralyt.com](https://quralyt.com) |
 | iOS V1.0.0 (iPhone & iPad) | 🔄 Pre-signing preparation complete (awaiting Apple Developer membership & physical testing) |
-| Google Play publication | ⏳ Planned (developer account active & verified) |
+| Google Play publication | ⏳ Prepared (production access granted) |
 | Dedicated tablet mode, TV, car (LYTDash™), and expanded learning features | ⏳ Future phases |
 
 *Further public documentation may include release notes, accessibility findings, and source acknowledgements. This documentation repository is not an invitation to modify QuraLYT's proprietary app code.*
@@ -287,7 +288,7 @@ Many of these languages have little or no Qur'an resources available today. This
 | | |
 | :--- | :--- |
 | Free core Qur'an reading, forever. | No advertising. |
-| No tracking. | Respect for the Noble Qur'an. |
+| No advertising. No analytics trackers. | Respect for the Noble Qur'an. |
 | Accessibility from the beginning, not as an afterthought. | Authentic resources with proper licensing and attribution. |
 
 <br />
