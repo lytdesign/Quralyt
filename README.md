@@ -23,7 +23,7 @@
 > [!NOTE]
 > **Current status.**
 > - **Android (Live):** **QuraLYT Free V1.0.16 (Build 19)** is publicly available via the official website at [quralyt.com](https://quralyt.com), complete with the core Qur'an reader, 31 Qur'an translations, English Tafsir Ibn Kathir, 114 original Surah artworks, offline recitations, four downloadable offline neural translation voices, bookmarks, and LYTSnap™ sharing.
-> - **Google Play:** The LYTDesign Google Play developer account is active and verified; QuraLYT is not yet published on Google Play, and [quralyt.com](https://quralyt.com) is currently the official download channel.
+> - **Google Play (Live):** QuraLYT Free is available on [Google Play](https://play.google.com/store/apps/details?id=com.lytdesign.quralyt), published by LYTDesign. The official APK remains available from [quralyt.com](https://quralyt.com).
 > - **iOS (In Preparation):** **QuraLYT Free V1.0.0** (iPhone & iPad) has completed pre-signing preparation and is awaiting Apple Developer Program membership and physical device testing. It is not yet publicly released. In sha Allah.
 
 <br />
@@ -201,13 +201,14 @@ Special reading modes include Full Screen Mode, Quiet Mode, Child Mode, Elderly 
 
 ## Download & Security Verification
 
-Download QuraLYT Free for Android exclusively through the official website at [**quralyt.com**](https://quralyt.com), which presents the official release details and security verification gate before download.
+Install QuraLYT Free for Android from [**Google Play**](https://play.google.com/store/apps/details?id=com.lytdesign.quralyt) or download the APK from the official website at [**quralyt.com**](https://quralyt.com), which presents the official release details and security verification gate before download. Only the Google Play listing published by LYTDesign is official.
 
 | Field | Verified Value |
 | :--- | :--- |
 | **Current Android Release** | **QuraLYT Free V1.0.16 (Build 19)** (`com.lytdesign.quralyt`) |
+| **Google Play** | [com.lytdesign.quralyt](https://play.google.com/store/apps/details?id=com.lytdesign.quralyt) |
 | **Official Download Page** | [quralyt.com](https://quralyt.com) |
-| **APK SHA-256** | `a5669156e88f1bb0e791054f3aae30b8c32e6837af382dae7f768e98e4ec3623` |
+| **APK SHA-256** | `41657f325c46659f9dc458fc4b43e15fc819fcc35e463c576f450d6a266e5f72` |
 | **Signing Certificate SHA-256** | `b2c9be9c3dea2bd16d7d248a64c7c8ac33aeec6bc3ce2307a586dc65936cf6dd` |
 | **Automated Security Verification** | Daily independent ClamAV scanning published in [release-manifest.json](https://security.quralyt.com/release-manifest.json) |
 
@@ -251,7 +252,7 @@ Many of these languages have little or no Qur'an resources available today. This
 | Four downloadable offline neural translation voices (EN, TR, JA, ZH) | ✅ Released (Android Free V1.0.6, Build 8) |
 | Official website distribution, SHA-256 & daily ClamAV verification | ✅ Live at [quralyt.com](https://quralyt.com) |
 | iOS V1.0.0 (iPhone & iPad) | 🔄 Pre-signing preparation complete (awaiting Apple Developer membership & physical testing) |
-| Google Play publication | ⏳ Prepared (production access granted) |
+| Google Play publication | ✅ Live |
 | Dedicated tablet mode, TV, car (LYTDash™), and expanded learning features | ⏳ Future phases |
 
 *Further public documentation may include release notes, accessibility findings, and source acknowledgements. This documentation repository is not an invitation to modify QuraLYT's proprietary app code.*
