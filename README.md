@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="QuraLYT. Read with clarity. Reflect with ease. A privacy first Qur'an app with a free core experience for every Muslim." width="100%" />
+<img src="assets/banner.svg" alt="QuraLYT. Read with clarity. Reflect with ease. The Noble Qur’an in a calm and private space, free for everyone, with no ads, no analytics trackers and no account." width="100%" />
 
 <br />
 
-![Android](https://img.shields.io/badge/Android-v1.0.16%20(Build%2019)-E8B84B?style=for-the-badge&logo=android&logoColor=26114D&labelColor=26114D)
-![iOS](https://img.shields.io/badge/iOS-Pre--Signing%20Preparation-26114D?style=for-the-badge&logo=apple&logoColor=white&labelColor=191850)
-![Price](https://img.shields.io/badge/Core-Free%20Forever-26114D?style=for-the-badge&labelColor=191850)
-![Privacy](https://img.shields.io/badge/Privacy-No%20Ads%20%C2%B7%20No%20Tracking-26114D?style=for-the-badge&labelColor=191850)
-![Mission](https://img.shields.io/badge/Mission-Sadaqah%20Jariyah-E8B84B?style=for-the-badge&labelColor=26114D)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Available-FFC247?style=for-the-badge&logo=googleplay&logoColor=FFC247&labelColor=26114D)](https://play.google.com/store/apps/details?id=com.lytdesign.quralyt)
+![Android](https://img.shields.io/badge/Android-1.0.16%20(Build%2019)-FFC247?style=for-the-badge&logo=android&logoColor=FFC247&labelColor=26114D)
+![App Store](https://img.shields.io/badge/App%20Store-Coming%20soon-3E1A5E?style=for-the-badge&logo=apple&logoColor=F4EFE6&labelColor=26114D)
+![Privacy](https://img.shields.io/badge/No%20ads%20%C2%B7%20No%20analytics%20trackers-3E1A5E?style=for-the-badge&labelColor=26114D)
+![Mission](https://img.shields.io/badge/Mission-Sadaqah%20Jariyah-FFC247?style=for-the-badge&labelColor=26114D)
 
 [**About**](#about) &nbsp;·&nbsp; [**Download & Security**](#download--security-verification) &nbsp;·&nbsp; [**Features**](#reading-experience) &nbsp;·&nbsp; [**Privacy**](#privacy) &nbsp;·&nbsp; [**Languages**](#languages) &nbsp;·&nbsp; [**Roadmap**](#roadmap) &nbsp;·&nbsp; [**Screenshots**](#screenshots) &nbsp;·&nbsp; [**Support**](#support-quralyt) &nbsp;·&nbsp; [**Credits**](#credits)
 
@@ -16,7 +16,7 @@
 
 <br />
 
-**QuraLYT** is an ad free, privacy first Qur'an app. Its core reading and listening experience is free for every Muslim, forever. Optional Pro and Elite experiences are planned for the future.
+**QuraLYT** presents the Noble Qur'an in a calm and private space: no ads, no analytics trackers and no account. Core Qur'an reading, listening and translations are free for everyone, forever. Optional Pro and Elite editions are planned for the future.
 
 *This public repository documents QuraLYT, its design, accessibility principles, features, security verification, and roadmap. It is not a public release of the proprietary application source code.*
 
@@ -24,13 +24,13 @@
 > **Current status.**
 > - **Android (Live):** **QuraLYT Free V1.0.16 (Build 19)** is publicly available via the official website at [quralyt.com](https://quralyt.com), complete with the core Qur'an reader, 31 Qur'an translations, English Tafsir Ibn Kathir, 114 original Surah artworks, offline recitations, four downloadable offline neural translation voices, bookmarks, and LYTSnap™ sharing.
 > - **Google Play (Live):** QuraLYT Free is available on [Google Play](https://play.google.com/store/apps/details?id=com.lytdesign.quralyt), published by LYTDesign. The official APK remains available from [quralyt.com](https://quralyt.com).
-> - **iOS (In Preparation):** **QuraLYT Free V1.0.0** (iPhone & iPad) has completed pre-signing preparation and is awaiting Apple Developer Program membership and physical device testing. It is not yet publicly released. In sha Allah.
+> - **iOS (Coming soon):** QuraLYT for iPhone and iPad is being prepared for the App Store. It is not yet available. In sha Allah.
 
 <br />
 
 ## About
 
-QuraLYT is a Qur'an platform created to help Muslims build a deeper connection with the words of Allah through a calm, respectful, distraction free experience. Every screen, interaction, and feature is designed to reduce digital noise and make reading, listening, learning, and reflecting feel natural and peaceful.
+QuraLYT is a Qur'an platform created to help people build a deeper connection with the words of Allah through a calm, respectful, distraction free experience. Every screen, interaction, and feature is designed to reduce digital noise and make reading, listening, learning, and reflecting feel natural and peaceful.
 
 QuraLYT was never created to compete. It was created to serve.
 
@@ -38,7 +38,7 @@ QuraLYT was never created to compete. It was created to serve.
 
 ### Why QuraLYT exists
 
-Many Qur'an apps are cluttered with ads, subscriptions, and data collection. I asked a different question: instead of what feature should be built next, how can reading the Noble Qur'an become calmer, clearer, more accessible, and more dignified for every Muslim.
+Many Qur'an apps are cluttered with ads, subscriptions, and data collection. I asked a different question: instead of what feature should be built next, how can reading the Noble Qur'an become calmer, clearer, more accessible, and more dignified for everyone.
 
 | Every decision begins with that question | |
 | :--- | :--- |
@@ -49,7 +49,7 @@ Many Qur'an apps are cluttered with ads, subscriptions, and data collection. I a
 
 ### Who QuraLYT is for
 
-QuraLYT is designed to be welcoming to the entire Ummah, across different ages, abilities, levels of experience, and backgrounds.
+QuraLYT is open to everyone: Muslims and anyone who wishes to read or listen to the Qur'an, across different ages, abilities, levels of experience, and backgrounds.
 
 | | |
 | :--- | :--- |
@@ -100,18 +100,17 @@ Within that system, QuraLYT's visual language is built to feel close to the trad
 
 *What QuraLYT is built to offer:*
 
-<img src="assets/features.svg" alt="What QuraLYT is built to offer: the complete Qur'an with no account required, immersive audio, Full Screen Mode, LYTSnap sharing, ribbon bookmarks, and calm themes." width="100%" />
+<img src="assets/features.svg" alt="QuraLYT features: the complete Qur’an with no account required, listening, LYTTouch help, LYTSnap sharing, 31 translations with English Tafsir Ibn Kathir, and four whole-environment themes." width="100%" />
 
 <br />
 
 - Complete Qur'an, all 114 Surahs, every Ayah
-- **Full Screen Mode:** one tap to remove every distraction
 - Ribbon style bookmarks, inspired by the traditional Mushaf, with reading progress saved
 - 114 Surah artworks throughout the app
 - Immersive Classic Audio Player, paired with Surah artwork, reciter selection, and playback controls
 - Streaming recitation, with optional downloads for offline listening
 - Continue Reading, with saved Surah, ayah, and reading progress
-- Multiple translation resources and Tafsir displayed with their source information
+- 31 translations of the meaning and English Tafsir Ibn Kathir, displayed with their source information
 - No account required to read the Qur'an
 
 ### Learning & Reflection
@@ -172,7 +171,7 @@ Resource credits and permissions apply to specific works; they do not imply that
 
 ## Free, Pro & Elite
 
-QuraLYT is built on a simple promise: the core Qur'an experience will always remain free. Every Muslim should be able to read, listen to, and reflect on the Qur'an without advertising, mandatory subscriptions, or locked essential features.
+QuraLYT is built on a simple promise: core Qur'an reading, listening and translations will always remain free. Everyone should be able to read, listen to, and reflect on the Qur'an without advertising, mandatory subscriptions, or locked essential features.
 
 For readers who want to go beyond a conventional Qur'an app, QuraLYT plans optional Pro and Elite experiences. These are not about restricting access to the Qur'an. They are about expanding how people can engage with it, through additional personalization, enhanced reading environments, cross device experiences, and future features that help different readers connect with the Qur'an in ways that suit them.
 
@@ -190,12 +189,14 @@ The environment around us influences how comfortable it feels to spend time read
 
 *Modern design should never compete with the Qur'an. It should quietly support it.*
 
-| Tier | Themes |
+| Theme | Availability |
 | :--- | :--- |
-| **Core (Free)** | Purple Bloom (default), Blue Dusk, Teal Garden |
-| **Elite** | Verdant Serenity, Velvet Night, Crimson Tide, Amber Night, Obsidian Flame, Royal Veil |
+| **Original** | Free, and the default theme |
+| **Purple Glide** · **Verdant Serenity** · **Emerald Sakeena** | Included as a complimentary 30-day experience; may require an entitlement afterwards |
 
-Special reading modes include Full Screen Mode, Quiet Mode, Child Mode, Elderly Mode, and Dash Mode, each designed for a different reading situation.
+Each theme changes the whole environment: backgrounds, boxes, reading frames, icons, the audio player and the splash screen, not just a colour. Changing theme keeps your reading progress, bookmarks and preferences.
+
+Kids, Elderly and Tablet modes are planned for future Pro and Elite editions; they are not part of the current release.
 
 <br />
 
@@ -233,7 +234,7 @@ Read the full Privacy Policy at [**quralyt.com/privacy.html**](https://quralyt.c
 ## Languages
 
 - **27 interface languages:** English, Japanese, Bengali, Norwegian Bokmål, Turkish, Indonesian, Simplified Chinese, Albanian, Cebuano, Bosnian, Croatian, German, Khmer, Lithuanian, Serbian (Cyrillic), Sinhala, Swedish, Tagalog, Tajik, Thai, Uzbek, Vietnamese, Italian, Greek, Korean, Persian, and Somali.
-- **30 available Qur'an translations** of the meaning, plus **English Tafsir Ibn Kathir**. The Qur'an is read in Arabic; translation availability is separate from interface language availability and depends on verified sources — not every interface language currently has a Qur'an translation.
+- **31 available Qur'an translations** of the meaning, plus **English Tafsir Ibn Kathir**. The Qur'an is read in Arabic; translation availability is separate from interface language availability and depends on verified sources — not every interface language currently has a Qur'an translation.
 - **4 downloadable offline neural translation voices:** English, Turkish, Japanese, and Mandarin Chinese.
 
 **Long term vision, underserved languages, future phases:** Fulfulde, Bambara, Wolof, Mooré, Igbo, Mandinka, Lingala, Dinka, Tigrinya, and more planned.
@@ -247,11 +248,11 @@ Many of these languages have little or no Qur'an resources available today. This
 | Stage | Status |
 | :--- | :--- |
 | Core UI design system (LYTGrid™) | ✅ Done |
-| Android phone interface, 27 UI languages, 30 translations & Tafsir Ibn Kathir | ✅ Released (Android Free V1.0.6, Build 8) |
+| Android phone interface, 27 UI languages, 31 translations & Tafsir Ibn Kathir | ✅ Released (current: Android Free V1.0.16, Build 19) |
 | Recitation downloads, scheduling, media controls & LYTSnap™ sharing | ✅ Released (Android Free V1.0.6, Build 8) |
 | Four downloadable offline neural translation voices (EN, TR, JA, ZH) | ✅ Released (Android Free V1.0.6, Build 8) |
 | Official website distribution, SHA-256 & daily ClamAV verification | ✅ Live at [quralyt.com](https://quralyt.com) |
-| iOS V1.0.0 (iPhone & iPad) | 🔄 Pre-signing preparation complete (awaiting Apple Developer membership & physical testing) |
+| iOS (iPhone & iPad) | 🔄 Coming soon to the App Store |
 | Google Play publication | ✅ Live |
 | Dedicated tablet mode, TV, car (LYTDash™), and expanded learning features | ⏳ Future phases |
 
@@ -263,15 +264,15 @@ Many of these languages have little or no Qur'an resources available today. This
 
 <table>
 <tr>
-<td width="25%" align="center"><img src="assets/screenshots/home.svg" alt="QuraLYT home screen" width="100%" /></td>
-<td width="25%" align="center"><img src="assets/screenshots/reading.png" alt="QuraLYT reading view" width="100%" /></td>
-<td width="25%" align="center"><img src="assets/screenshots/themes.png" alt="QuraLYT themes" width="100%" /></td>
-<td width="25%" align="center"><img src="assets/screenshots/media player.png" alt="QuraLYT Media Player" width="100%" /></td>
+<td width="25%" align="center"><img src="assets/screenshots/home.png" alt="QuraLYT home screen" width="100%" /></td>
+<td width="25%" align="center"><img src="assets/screenshots/reading.png" alt="QuraLYT Mushaf reading view" width="100%" /></td>
+<td width="25%" align="center"><img src="assets/screenshots/surah-list.png" alt="QuraLYT Surah list" width="100%" /></td>
+<td width="25%" align="center"><img src="assets/screenshots/media player.png" alt="QuraLYT media player" width="100%" /></td>
 </tr>
 <tr>
 <td align="center"><sub><b>Home</b><br />The entry point into QuraLYT</sub></td>
 <td align="center"><sub><b>Reading</b><br />Calm, distraction free reading</sub></td>
-<td align="center"><sub><b>Themes</b><br />Calm palettes</sub></td>
+<td align="center"><sub><b>Surah List</b><br />All 114 Surahs, clearly organised</sub></td>
 <td align="center"><sub><b>Media Player</b><br />Peaceful listening to the Qur'an</sub></td>
 </tr>
 </table>
@@ -288,7 +289,7 @@ Many of these languages have little or no Qur'an resources available today. This
 
 | | |
 | :--- | :--- |
-| Free core Qur'an reading, forever. | No advertising. |
+| Core Qur'an reading, listening and translations, free forever. | No account required. |
 | No advertising. No analytics trackers. | Respect for the Noble Qur'an. |
 | Accessibility from the beginning, not as an afterthought. | Authentic resources with proper licensing and attribution. |
 
@@ -296,7 +297,7 @@ Many of these languages have little or no Qur'an resources available today. This
 
 ## Support QuraLYT
 
-QuraLYT is built as a long term project to serve the Muslim Ummah through a free, ad free, and privacy first Qur'an experience.
+QuraLYT is built as a long term project to serve everyone who turns to the Qur'an, through a calm and private Qur'an experience, with no ads and no analytics trackers.
 
 There are no investors, no advertising, and no user profiling. If you would like to help support continued development, accessibility improvements, translations, and maintenance, your support is greatly appreciated and always voluntary. The core Qur'an reading experience will remain free for everyone, In sha Allah.
 
