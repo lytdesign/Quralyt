@@ -2,11 +2,11 @@
 
 <img src="assets/banner.svg" alt="QuraLYT. Read with clarity. Reflect with ease. The Noble Qur’an in a calm and private space, free for everyone, with no ads, no analytics trackers and no account." width="100%" />
 
+<a href="https://play.google.com/store/apps/details?id=com.lytdesign.quralyt"><img src="assets/badges/google-play.svg" alt="Get it on Google Play" height="56" /></a>&nbsp;&nbsp;<img src="assets/badges/apple-store.svg" alt="App Store: coming soon" height="56" />
+
 <br />
 
-[![Google Play](https://img.shields.io/badge/Google%20Play-Available-FFC247?style=for-the-badge&logo=googleplay&logoColor=FFC247&labelColor=26114D)](https://play.google.com/store/apps/details?id=com.lytdesign.quralyt)
 ![Android](https://img.shields.io/badge/Android-1.0.16%20(Build%2019)-FFC247?style=for-the-badge&logo=android&logoColor=FFC247&labelColor=26114D)
-![App Store](https://img.shields.io/badge/App%20Store-Coming%20soon-3E1A5E?style=for-the-badge&logo=apple&logoColor=F4EFE6&labelColor=26114D)
 ![Privacy](https://img.shields.io/badge/No%20ads%20%C2%B7%20No%20analytics%20trackers-3E1A5E?style=for-the-badge&labelColor=26114D)
 ![Mission](https://img.shields.io/badge/Mission-Sadaqah%20Jariyah-FFC247?style=for-the-badge&labelColor=26114D)
 
